@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="amoled_black">#050505</color>
+    <color name="charcoal_card">#111111</color>
+    <color name="dark_gray_button">#202020</color>
+    <color name="mid_gray_border">#343434</color>
+    <color name="pure_white">#FFFFFF</color>
+    <color name="navy_accent">#17365B</color>
+</resources>

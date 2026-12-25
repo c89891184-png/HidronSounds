@@ -1,0 +1,2 @@
+-keep class com.nayron.hidronsounds.whatsapp.StickerContentProvider { *; }
+-keep class com.nayron.hidronsounds.data.** { *; }
